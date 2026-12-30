@@ -14,7 +14,9 @@ space `Δ` of P. Roy (1962), the space `P_O` of A. J. Ostaszewski (1990) and the
 Kulesza (1990). They are the natural candidates. This repository shows that none of them is an example,
 not even for pairs of points.
 
-**This only rules out these known candidates. The question itself stays open.**
+**This only rules out these known candidates. The answer to the question itself is yes:** see
+[closed-set-selection-positive-dimension](https://github.com/m5991/closed-set-selection-positive-dimension) (30 December 2026), which uses
+another variant of the space of Kulesza.
 
 **What is proved**
 

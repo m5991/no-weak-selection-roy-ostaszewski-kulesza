@@ -66,7 +66,8 @@ For (a) let `Z = O` and let `g` be the identity. For (b) let `g` be the embeddin
 onto its copy. For (c) let `O = X = Z`.
 
 The theorem only rules out these known candidates and the spaces that contain an open piece of one of
-them. The question of Gutev and Nogura stays open.
+them. The question of Gutev and Nogura has the answer yes, see
+https://github.com/m5991/closed-set-selection-positive-dimension (30 December 2026).
 
 ## 1. From selections to a relation
 
