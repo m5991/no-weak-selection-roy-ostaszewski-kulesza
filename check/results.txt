@@ -1,0 +1,25 @@
+Output of our run on 30 December 2026 (Lean 4.36.0, Mathlib v4.36.0).
+
+$ ./check/run.sh --no-cache-get
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built NoWeakSelection (14s)
+warning: NoWeakSelection.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: NoWeakSelection.lean:1730:0: 'ClassicalSpaces.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoWeakSelection.lean:1731:0: 'ClassicalSpaces.no_weak_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoWeakSelection.lean:1732:0: 'ClassicalSpaces.no_closed_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoWeakSelection.lean:1733:0: 'ClassicalSpaces.exists_enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoWeakSelection.lean:1734:0: 'ClassicalSpaces.exists_bijections' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran NoWeakSelection:irArts
+warning: NoWeakSelection.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 18957 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt
+
+$ python3 check/definitions.py Chapter17.lean
+IsSelection: identical
+HasSelection: identical
+finiteFamily: identical
+closedFamily: identical

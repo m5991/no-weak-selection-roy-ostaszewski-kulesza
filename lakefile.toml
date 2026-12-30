@@ -1,0 +1,10 @@
+name = "no_weak_selection"
+defaultTargets = ["NoWeakSelection"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "NoWeakSelection"

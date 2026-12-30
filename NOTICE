@@ -1,0 +1,6 @@
+No continuous selection for pairs on the spaces of Roy, Ostaszewski and Kulesza
+
+This repository contains four definitions (IsSelection, HasSelection, finiteFamily, closedFamily)
+copied unchanged from Formal Conjectures, https://github.com/google-deepmind/formal-conjectures,
+file FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean,
+Copyright 2026 The Formal Conjectures Authors, Apache License, Version 2.0.

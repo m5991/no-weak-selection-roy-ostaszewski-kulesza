@@ -1,0 +1,37 @@
+{
+  "export_file_path": "check/export.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "ClassicalSpaces.IsSelection",
+    "ClassicalSpaces.HasSelection",
+    "ClassicalSpaces.finiteFamily",
+    "ClassicalSpaces.closedFamily",
+    "ClassicalSpaces.CodedSpace.W",
+    "ClassicalSpaces.CodedSpace.code",
+    "ClassicalSpaces.CodedSpace.N",
+    "ClassicalSpaces.Omega1",
+    "ClassicalSpaces.Ostaszewski",
+    "ClassicalSpaces.PosReal",
+    "ClassicalSpaces.InjSeq",
+    "ClassicalSpaces.Roy",
+    "ClassicalSpaces.tailClass",
+    "ClassicalSpaces.kulesza",
+    "ClassicalSpaces.IsEnumeration",
+    "ClassicalSpaces.main_theorem",
+    "ClassicalSpaces.no_weak_selection",
+    "ClassicalSpaces.no_closed_selection",
+    "ClassicalSpaces.exists_enumeration",
+    "ClassicalSpaces.exists_bijections"
+  ],
+  "pp_output_path": "check/nanoda_statements.txt",
+  "pp_to_stdout": false,
+  "print_success_message": true
+}
